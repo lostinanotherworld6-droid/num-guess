@@ -1,0 +1,22 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap');
+:root { font-family: 'DM Sans', sans-serif; color: #f5f7ff; background: #101322; font-synthesis: none; }
+* { box-sizing: border-box; }
+body { min-height: 100vh; margin: 0; display: grid; place-items: center; padding: 24px; background: radial-gradient(circle at 15% 15%, rgba(91,76,220,.28), transparent 32%), radial-gradient(circle at 85% 85%, rgba(0,190,170,.18), transparent 30%), #101322; }
+.game-card { width: min(100%,470px); padding: 42px; border: 1px solid rgba(255,255,255,.12); border-radius: 26px; background: rgba(25,29,49,.88); box-shadow: 0 24px 80px rgba(0,0,0,.35); text-align: center; }
+.eyebrow { color: #9b9efb; font-size: .72rem; font-weight: 700; letter-spacing: .18em; }
+h1 { margin: 13px 0 10px; font: 700 clamp(2rem,7vw,2.65rem) 'Space Grotesk',sans-serif; letter-spacing: -.06em; }
+h1 span { color: #8d8cff; }
+.intro { color: #aeb4c9; line-height: 1.6; } .intro strong { color: #f5f7ff; }
+.number-display { width: 116px; height: 116px; margin: 28px auto; display: grid; place-items: center; border: 1px solid rgba(141,140,255,.5); border-radius: 30px; background: linear-gradient(145deg,rgba(141,140,255,.2),rgba(0,190,170,.08)); color: #fff; font: 700 3.3rem 'Space Grotesk',sans-serif; }
+form { text-align: left; } label { display: block; margin-bottom: 9px; color: #c7cbe0; font-size: .9rem; }
+.guess-row { display: flex; gap: 10px; }
+input { width: 100%; min-width: 0; padding: 15px; border: 1px solid #3b405e; border-radius: 12px; outline: none; background: #15192b; color: white; font: inherit; }
+input:focus { border-color: #9996ff; box-shadow: 0 0 0 3px rgba(141,140,255,.13); }
+button { padding: 0 20px; border: 0; border-radius: 12px; background: #8986ff; color: #101322; font: 700 .95rem 'DM Sans',sans-serif; cursor: pointer; transition: transform .15s ease,filter .15s ease; }
+button:hover { filter: brightness(1.1); transform: translateY(-1px); } button:active { transform: translateY(0); } button:disabled { opacity: .55; cursor: not-allowed; }
+.message { min-height: 26px; margin: 19px 0; color: #c5c8dc; font-weight: 600; } .message.success { color: #64e6c2; } .message.error { color: #ff9d9d; }
+.stats { display: flex; justify-content: center; gap: 55px; margin: 23px 0; padding: 18px; border: 1px solid rgba(255,255,255,.08); border-radius: 15px; background: rgba(255,255,255,.035); }
+.stats div { display: grid; gap: 4px; } .stats span { font: 700 1.45rem 'Space Grotesk',sans-serif; } .stats small { color: #9299b3; font-size: .75rem; }
+.reset-button { min-height: 44px; padding: 0 20px; background: transparent; border: 1px solid #555a7b; color: #e7e8f4; }
+.hint { margin: 22px 0 0; color: #8189a5; font-size: .78rem; }
+@media (max-width:480px) { .game-card { padding: 30px 22px; } .guess-row { flex-direction: column; } .guess-row button { min-height: 48px; } }
