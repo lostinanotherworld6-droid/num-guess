@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Guess the Number</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="game-card">
+    <div class="eyebrow">A LITTLE BRAIN CHALLENGE</div>
+    <h1>Guess the Number<span>.</span></h1>
+    <p class="intro">I'm thinking of a number between <strong>1 and 100</strong>. Can you find it?</p>
+    <div class="number-display" id="numberDisplay">?</div>
+    <form id="guessForm">
+      <label for="guessInput">Your guess</label>
+      <div class="guess-row">
+        <input id="guessInput" type="number" min="1" max="100" placeholder="Enter 1–100" required>
+        <button type="submit">Guess</button>
+      </div>
+    </form>
+    <p class="message" id="message" aria-live="polite">Make your first guess!</p>
+    <div class="stats">
+      <div><span id="attempts">0</span><small>Attempts</small></div>
+      <div><span id="bestScore">—</span><small>Best score</small></div>
+    </div>
+    <button class="reset-button" id="resetButton" type="button">Start a new game</button>
+    <p class="hint">Tip: I'll tell you if your guess is too high or too low.</p>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
